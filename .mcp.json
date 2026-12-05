@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "etfmcap": {
+      "type": "http",
+      "url": "https://etfmcap.com/mcp-public/"
+    }
+  }
+}

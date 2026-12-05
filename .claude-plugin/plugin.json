@@ -1,0 +1,23 @@
+{
+  "name": "etfmcap",
+  "displayName": "ETFMCap",
+  "version": "1.0.0",
+  "description": "Find actively managed ETFs available in Europe, look up fund profiles and historical assets, and compare asset managers using published ETFMCap data.",
+  "author": {
+    "name": "ETFMCap",
+    "email": "contact@etfmcap.com",
+    "url": "https://etfmcap.com"
+  },
+  "homepage": "https://etfmcap.com",
+  "license": "MIT",
+  "keywords": [
+    "etf",
+    "ucits",
+    "fund-data",
+    "assets-under-management"
+  ],
+  "supportUrl": "https://etfmcap.com/terms/#15-contact",
+  "privacyPolicyUrl": "https://etfmcap.com/privacy/",
+  "termsOfServiceUrl": "https://etfmcap.com/terms/",
+  "repository": "https://github.com/etfmcap/etfmcap-claude"
+}
