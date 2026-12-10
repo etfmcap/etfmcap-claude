@@ -5,7 +5,6 @@
   "description": "Find actively managed ETFs available in Europe, look up fund profiles and historical assets, and compare asset managers using published ETFMCap data.",
   "author": {
     "name": "ETFMCap",
-    "email": "contact@etfmcap.com",
     "url": "https://etfmcap.com"
   },
   "homepage": "https://etfmcap.com",
