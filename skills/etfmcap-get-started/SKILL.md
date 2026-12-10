@@ -5,7 +5,7 @@ description: Use ETFMCap to explore actively managed ETFs available in Europe. E
 
 # Get started with ETFMCap
 
-ETFMCap is a reference site for actively managed ETFs available in Europe. It tracks new launches, publishes fund profiles, and shows how much money funds manage in euros over time. It also compares asset managers by their share of the assets in the ETFs it tracks. The plugin gives Claude read-only access to the data published at [etfmcap.com](https://etfmcap.com).
+ETFMCap is a reference site for actively managed ETFs available in Europe. It tracks new launches, publishes fund profiles, and shows how much money funds manage in euros over time. It also compares asset managers by their share of the assets in the ETFs it tracks. The plugin gives Claude read-only access to the data ETFMCap publishes.
 
 ## Tools
 
@@ -22,7 +22,7 @@ ETFMCap is a reference site for actively managed ETFs available in Europe. It tr
 
 ## Rules
 
-1. Use the tool results for fund identifiers, names, dates and figures. Include the ISIN and ETFMCap profile link when available.
+1. Use the tool results for fund identifiers, names, dates and figures. Include the ISIN, and the ETFMCap profile page when the tool returns one.
 2. Give the observation date and currency for assets under management. State whether the series covers the share class or the fund compartment. Describe market shares as percentages within ETFMCap's coverage universe.
 3. If a query has no results, returns an error or asks for data ETFMCap cannot provide, explain what is unavailable. Offer a supported follow-up when relevant.
 4. For trade, payment or account-change requests, explain that ETFMCap provides read-only market data and that its data must not be used to make investment decisions.
